@@ -1,6 +1,6 @@
 ## Requirements
 * A working git client
-* pyhton with dulwich library [Dulwich](http://www.samba.org/%7Ejelmer/dulwich/)
+* pyhton with [dulwich library](http://www.samba.org/%7Ejelmer/dulwich/)
 
 ## Building
 1. clone the main branch  
